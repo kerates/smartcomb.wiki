@@ -6,3 +6,5 @@ Smart comb
 -# Bluetooth coding is still in process. Debugging now. Having fingers crossed since we will be getting a load sensor only tomorrow morning.
  **H.O.P.E- Sometimes that's all you have, when you have nothing else. But if you have it, you have everything.**
 The quote describes our current situation best.
+
+# Adding tips for each type of hair in our app.We will be getting a load sensor possibly by tomorrow morning.
