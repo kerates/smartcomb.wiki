@@ -11,4 +11,6 @@ The quote describes our current situation best.
 
 # Still debugging the code. We are having hope that we will somehow crack the code as soon as possible.**Arise awake and stop not till the goal is reached** -believing in these words, we are progressing... 
 
+#successfully completed tips and bluetooth connection in our app. Our load sensor detects output in analog form. For more precision adc is needed.
+
 #just replaced the damaged load sensor with the new one. checking the code for the Bluetooth transmission.
