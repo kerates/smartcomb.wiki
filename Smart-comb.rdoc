@@ -8,4 +8,5 @@ Smart comb
 The quote describes our current situation best.
 
 # Adding tips for each type of hair in our app.We will be getting a load sensor possibly by tomorrow morning.
+
 # Still debugging the code. We are having hope that we will somehow crack the code as soon as possible."Arise awake and stop not till the goal is reached" -believing in these words, we are progressing... 
